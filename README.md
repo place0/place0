@@ -81,7 +81,7 @@ Raku        ▰▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱    4.3%
 JavaScript  ▰▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱    4.3%</pre>
 </div>
 
-<p align="center"><sub>updated 2026-12-16 16:13 KST</sub></p>
+<p align="center"><sub>updated 2026-12-17 07:25 KST</sub></p>
 <!-- STATS:END -->
 
 <h3 align="center">⏳ Coding time 💻</h3>
